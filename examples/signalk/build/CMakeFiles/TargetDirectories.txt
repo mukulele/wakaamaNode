@@ -1,0 +1,10 @@
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/wakaama_command_line.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/wakaama_platform_posix.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/wakaama_transport_posix_udp.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/wakaama_transport_tinydtls.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/external_tinydtls.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/wakaama_transport_testing_fake.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/wakaama_static.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/signalk_lwm2m.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/edit_cache.dir
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/rebuild_cache.dir

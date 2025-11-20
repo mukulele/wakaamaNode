@@ -1,0 +1,3 @@
+/home/pi/wakaamaNode/examples/linux_win_screen_control/build/CMakeFiles/linux_cpp_example.dir
+/home/pi/wakaamaNode/examples/linux_win_screen_control/build/CMakeFiles/edit_cache.dir
+/home/pi/wakaamaNode/examples/linux_win_screen_control/build/CMakeFiles/rebuild_cache.dir

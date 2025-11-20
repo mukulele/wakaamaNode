@@ -1,0 +1,1 @@
+cmd='/home/pi/wakaamaNode/src/wakaama/transport/tinydtls/third_party/tinydtls/configure;--host=cc'

@@ -1,0 +1,133 @@
+CMakeFiles/linux_cpp_example.dir/home/pi/wakaamaNode/src/c_connect.c.o: \
+ /home/pi/wakaamaNode/src/c_connect.c /usr/include/stdc-predef.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/c_connect.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/liblwm2m.h \
+ /usr/lib/gcc/aarch64-linux-gnu/12/include/stdint.h /usr/include/stdint.h \
+ /usr/include/aarch64-linux-gnu/bits/libc-header-start.h \
+ /usr/include/features.h /usr/include/features-time64.h \
+ /usr/include/aarch64-linux-gnu/bits/wordsize.h \
+ /usr/include/aarch64-linux-gnu/bits/timesize.h \
+ /usr/include/aarch64-linux-gnu/sys/cdefs.h \
+ /usr/include/aarch64-linux-gnu/bits/long-double.h \
+ /usr/include/aarch64-linux-gnu/gnu/stubs.h \
+ /usr/include/aarch64-linux-gnu/gnu/stubs-lp64.h \
+ /usr/include/aarch64-linux-gnu/bits/types.h \
+ /usr/include/aarch64-linux-gnu/bits/typesizes.h \
+ /usr/include/aarch64-linux-gnu/bits/time64.h \
+ /usr/include/aarch64-linux-gnu/bits/wchar.h \
+ /usr/include/aarch64-linux-gnu/bits/stdint-intn.h \
+ /usr/include/aarch64-linux-gnu/bits/stdint-uintn.h \
+ /usr/lib/gcc/aarch64-linux-gnu/12/include/stddef.h \
+ /usr/lib/gcc/aarch64-linux-gnu/12/include/stdbool.h /usr/include/time.h \
+ /usr/include/aarch64-linux-gnu/bits/time.h \
+ /usr/include/aarch64-linux-gnu/bits/types/clock_t.h \
+ /usr/include/aarch64-linux-gnu/bits/types/time_t.h \
+ /usr/include/aarch64-linux-gnu/bits/types/struct_tm.h \
+ /usr/include/aarch64-linux-gnu/bits/types/struct_timespec.h \
+ /usr/include/aarch64-linux-gnu/bits/endian.h \
+ /usr/include/aarch64-linux-gnu/bits/endianness.h \
+ /usr/include/aarch64-linux-gnu/bits/types/clockid_t.h \
+ /usr/include/aarch64-linux-gnu/bits/types/timer_t.h \
+ /usr/include/aarch64-linux-gnu/bits/types/struct_itimerspec.h \
+ /usr/include/aarch64-linux-gnu/bits/types/locale_t.h \
+ /usr/include/aarch64-linux-gnu/bits/types/__locale_t.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/config.h \
+ /home/pi/wakaamaNode/examples/linux_win_screen_control/src/wakaama_config.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/platform.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/errorcodes.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/list.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/utils.h \
+ /usr/include/string.h /usr/include/strings.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/uri.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/er-coap-13/er-coap-13.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/data.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/server_object.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/block1.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/tlv.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/json.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/objects.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/observe.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/transaction.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/registration.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/server_clientlist.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/discover.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/bootstrap.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/context.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/communication.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/lwm2m_client.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../wakaama/lwm2m_server.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/context.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/../../internal_objects.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/c_objects.h /usr/include/assert.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/object_device.h \
+ /home/pi/wakaamaNode/src/wakaama/internals.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/debug.h \
+ /home/pi/wakaamaNode/src/include/lwm2m/network.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/ssl.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/config.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/check_config.h \
+ /usr/lib/gcc/aarch64-linux-gnu/12/include/limits.h \
+ /usr/lib/gcc/aarch64-linux-gnu/12/include/syslimits.h \
+ /usr/include/limits.h /usr/include/aarch64-linux-gnu/bits/posix1_lim.h \
+ /usr/include/aarch64-linux-gnu/bits/local_lim.h \
+ /usr/include/linux/limits.h \
+ /usr/include/aarch64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+ /usr/include/aarch64-linux-gnu/bits/pthread_stack_min.h \
+ /usr/include/aarch64-linux-gnu/bits/posix2_lim.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/bignum.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/ecp.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/ssl_ciphersuites.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/pk.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/md.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/rsa.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/cipher.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/x509_crt.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/x509.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/asn1.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/x509_crl.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/platform_time.h \
+ /home/pi/wakaamaNode/src/network/network_common.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/ssl_cookie.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/ssl.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/entropy.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/sha512.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/ctr_drbg.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/aes.h \
+ /home/pi/wakaamaNode/src/network/mbedtls/include/mbedtls/debug.h \
+ /home/pi/wakaamaNode/src/network/network_posix.h \
+ /usr/include/aarch64-linux-gnu/sys/socket.h \
+ /usr/include/aarch64-linux-gnu/bits/types/struct_iovec.h \
+ /usr/include/aarch64-linux-gnu/bits/socket.h \
+ /usr/include/aarch64-linux-gnu/sys/types.h /usr/include/endian.h \
+ /usr/include/aarch64-linux-gnu/bits/byteswap.h \
+ /usr/include/aarch64-linux-gnu/bits/uintn-identity.h \
+ /usr/include/aarch64-linux-gnu/sys/select.h \
+ /usr/include/aarch64-linux-gnu/bits/select.h \
+ /usr/include/aarch64-linux-gnu/bits/types/sigset_t.h \
+ /usr/include/aarch64-linux-gnu/bits/types/__sigset_t.h \
+ /usr/include/aarch64-linux-gnu/bits/types/struct_timeval.h \
+ /usr/include/aarch64-linux-gnu/bits/pthreadtypes.h \
+ /usr/include/aarch64-linux-gnu/bits/thread-shared-types.h \
+ /usr/include/aarch64-linux-gnu/bits/pthreadtypes-arch.h \
+ /usr/include/aarch64-linux-gnu/bits/atomic_wide_counter.h \
+ /usr/include/aarch64-linux-gnu/bits/struct_mutex.h \
+ /usr/include/aarch64-linux-gnu/bits/struct_rwlock.h \
+ /usr/include/aarch64-linux-gnu/bits/socket_type.h \
+ /usr/include/aarch64-linux-gnu/bits/sockaddr.h \
+ /usr/lib/linux/uapi/arm64/asm/socket.h /usr/include/asm-generic/socket.h \
+ /usr/include/linux/posix_types.h /usr/include/linux/stddef.h \
+ /usr/lib/linux/uapi/arm64/asm/posix_types.h \
+ /usr/include/asm-generic/posix_types.h \
+ /usr/lib/linux/uapi/arm64/asm/bitsperlong.h \
+ /usr/include/asm-generic/bitsperlong.h \
+ /usr/lib/linux/uapi/arm64/asm/sockios.h \
+ /usr/include/asm-generic/sockios.h \
+ /usr/include/aarch64-linux-gnu/bits/types/struct_osockaddr.h \
+ /usr/include/aarch64-linux-gnu/sys/epoll.h \
+ /usr/include/aarch64-linux-gnu/bits/epoll.h \
+ /usr/include/aarch64-linux-gnu/sys/time.h /usr/include/stdlib.h \
+ /usr/include/aarch64-linux-gnu/bits/waitflags.h \
+ /usr/include/aarch64-linux-gnu/bits/waitstatus.h \
+ /usr/include/aarch64-linux-gnu/bits/floatn.h \
+ /usr/include/aarch64-linux-gnu/bits/floatn-common.h \
+ /usr/include/alloca.h /usr/include/aarch64-linux-gnu/bits/stdlib-float.h

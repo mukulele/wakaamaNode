@@ -1,0 +1,14 @@
+# Target labels
+ external_tinydtls
+# Source files and their labels
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/external_tinydtls
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/external_tinydtls.rule
+/home/pi/wakaamaNode/examples/signalk/build/CMakeFiles/external_tinydtls-complete.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-autoheader.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-build.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-configure.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-download.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-install.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-mkdir.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-patch.rule
+/home/pi/wakaamaNode/examples/signalk/build/external_tinydtls-prefix/src/external_tinydtls-stamp/external_tinydtls-update.rule
